@@ -62,6 +62,9 @@ export function NavBar() {
           <Link href="/curriculum" className="font-newsreader whitespace-nowrap text-[14px] leading-none text-nav-link sm:text-[14.5px]">
             Curriculum
           </Link>
+          <Link href="/calendar" className="font-newsreader whitespace-nowrap text-[14px] leading-none text-nav-link sm:text-[14.5px]">
+            Calendar
+          </Link>
           <a
             href={slackInviteUrl}
             className="font-newsreader whitespace-nowrap rounded-[2px] bg-burnt px-3 py-[12px] text-[15px] leading-none [text-box:trim-both_cap_alphabetic] font-medium text-white transition-colors hover:bg-burnt-dark sm:px-4 sm:text-[15.5px]"
