@@ -7,8 +7,9 @@ export const metadata: Metadata = {
   description: "Upcoming Austin AI Alignment general meetings, fellowship sessions and events.",
 };
 
+// Replace the URL to update the embedded calendar
 const CALENDAR_SRC =
-  "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FChicago&showPrint=0&title=A%5E3%20Events&src=YXVzdGluYWlhbGlnbm1lbnRAZ21haWwuY29t&src=ODRhOTcxNTQ2NmQzNDEyYzliZGRhNzhlZjA2N2NkNWVmZDJiOWM3NzQyYzM5ZDIyM2JiMzIzZWViNjE1NGY5M0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ODFhNWM5NWIzZWI5MzcyOGUwYjVjNmVmNmEzNTZkZGM1ZGNlMTU4YmFkNGM0YWM3YTc2ODcxMDQ4MjkzMWYwZEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZjFiMmU3ZTg0YjZkODA1MWUwMmNmYTMxYjQ4ODA0OTY0M2QzNjg0MjE3NmY3MzBiZDhiYmI2OTI2NWU0NWVmNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZW4udXNhI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%23ef6c00&color=%23d50000&color=%23039be5&color=%23f6bf26&color=%23a79b8e";
+  "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FChicago&showPrint=0&title=Austin%20AI%20Alignment%20Events&mode=AGENDA&src=YXVzdGluYWlhbGlnbm1lbnRAZ21haWwuY29t&src=ODRhOTcxNTQ2NmQzNDEyYzliZGRhNzhlZjA2N2NkNWVmZDJiOWM3NzQyYzM5ZDIyM2JiMzIzZWViNjE1NGY5M0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ODFhNWM5NWIzZWI5MzcyOGUwYjVjNmVmNmEzNTZkZGM1ZGNlMTU4YmFkNGM0YWM3YTc2ODcxMDQ4MjkzMWYwZEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZjFiMmU3ZTg0YjZkODA1MWUwMmNmYTMxYjQ4ODA0OTY0M2QzNjg0MjE3NmY3MzBiZDhiYmI2OTI2NWU0NWVmNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23ef6c00&color=%23d50000&color=%23039be5&color=%23f6bf26";
 
 export default function CalendarPage() {
   return (
@@ -23,15 +24,9 @@ export default function CalendarPage() {
           speakers, and all kinds of other events!
         </p>
         <iframe
-          src={`${CALENDAR_SRC}&mode=AGENDA`}
-          title="Austin AI Alignment Calendar"
-          className="block h-[800px] w-full border border-[#777] sm:hidden"
-          loading="lazy"
-        />
-        <iframe
           src={CALENDAR_SRC}
           title="Austin AI Alignment Calendar"
-          className="hidden h-[800px] w-full border border-[#777] sm:block"
+          className="block h-[clamp(360px,60svh,600px)] w-full border border-hairline sm:h-[800px]"
           loading="lazy"
         />
       </main>
